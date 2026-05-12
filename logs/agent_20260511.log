@@ -1,0 +1,106 @@
+2026-05-11 01:13:59,679 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-05-11 01:13:59,680 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 在我城市当前的天气下，机器人如何保养
+2026-05-11 01:14:05,560 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-05-11 01:14:05,561 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:14:05,562 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-05-11 01:14:05,596 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-05-11 01:14:05,609 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 杭州
+2026-05-11 01:14:08,731 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-05-11 01:14:08,731 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '杭州'}
+2026-05-11 01:14:08,732 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-05-11 01:14:09,274 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-05-11 01:14:09,275 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市杭州天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-05-11 01:14:14,180 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-05-11 01:14:14,181 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人在晴天中等湿度环境下的保养方法'}
+2026-05-11 01:14:16,722 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-05-11 01:14:17,079 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-05-11 01:14:17,079 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及扫地机器人在晴天中等湿度环境下的具体保养方法。
+2026-05-11 01:14:20,465 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-05-11 01:14:20,466 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-05-11 01:14:25,436 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-05-11 01:14:26,229 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-05-11 01:14:26,230 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 定期清理尘盒、滤网和滚刷，检查并清除边刷和传感器上的缠绕物及灰尘，保持充电座周围清洁，避免在潮湿或有水区域使用，并定期检查电池状态和软件更新。
+2026-05-11 01:15:23,807 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-05-11 01:15:23,808 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 在今天的西安，机器人如何保养
+2026-05-11 01:15:29,044 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-05-11 01:15:29,044 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:15:29,045 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-05-11 01:15:29,079 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-05-11 01:15:29,080 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 深圳
+2026-05-11 01:15:36,160 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-05-11 01:15:36,160 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '西安'}
+2026-05-11 01:15:36,161 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-05-11 01:15:36,701 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-05-11 01:15:36,702 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市西安天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-05-11 01:15:45,801 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-05-11 01:15:45,801 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人在晴天、湿度50%、空气质量优的环境如何保养'}
+2026-05-11 01:15:48,763 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-05-11 01:15:49,204 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-05-11 01:15:49,205 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及扫地机器人在晴天、湿度50%、空气质量优环境下的具体保养方法。
+2026-05-11 01:18:24,091 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-05-11 01:18:24,092 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 帮我生成使用报告
+2026-05-11 01:18:27,883 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-05-11 01:18:27,883 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:18:27,885 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-05-11 01:18:27,941 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-05-11 01:18:27,942 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1002
+2026-05-11 01:18:31,979 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-05-11 01:18:31,980 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:18:31,981 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-05-11 01:18:32,070 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-05-11 01:18:32,071 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-09
+2026-05-11 01:18:35,469 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-05-11 01:18:35,469 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:18:35,470 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-05-11 01:18:35,772 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-05-11 01:18:35,773 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-05-11 01:18:39,751 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-05-11 01:18:39,752 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1002', 'month': '2025-09'}
+2026-05-11 01:18:39,754 - agent - ERROR - middleware.py:31 - 工具fetch_external_data调用失败，原因：外部数据文件C:\Users\86135\PycharmProjects\PythonProject\Agent智能体\data/external/records.csv不存在
+2026-05-11 01:24:51,026 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-05-11 01:24:51,026 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 帮我生成使用报告
+2026-05-11 01:24:54,499 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-05-11 01:24:54,500 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:24:54,501 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-05-11 01:24:54,803 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-05-11 01:24:54,803 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-05-11 01:24:56,682 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-05-11 01:24:56,682 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:24:56,683 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-05-11 01:24:56,739 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-05-11 01:24:56,740 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1006
+2026-05-11 01:24:59,199 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-05-11 01:24:59,200 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:24:59,200 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-05-11 01:24:59,290 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-05-11 01:24:59,290 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-08
+2026-05-11 01:25:01,967 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-05-11 01:25:01,967 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1006', 'month': '2025-08'}
+2026-05-11 01:25:01,968 - agent - ERROR - middleware.py:31 - 工具fetch_external_data调用失败，原因：外部数据文件C:\Users\86135\PycharmProjects\PythonProject\Agent智能体\data/external/records.csv不存在
+2026-05-11 01:26:04,447 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-05-11 01:26:04,447 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 帮我生成使用报告
+2026-05-11 01:26:08,659 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-05-11 01:26:08,660 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:26:08,661 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-05-11 01:26:08,716 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-05-11 01:26:08,717 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1010
+2026-05-11 01:26:10,537 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-05-11 01:26:10,538 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:26:10,539 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-05-11 01:26:10,628 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-05-11 01:26:10,629 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-06
+2026-05-11 01:26:12,429 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-05-11 01:26:12,429 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-05-11 01:26:12,430 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-05-11 01:26:12,727 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-05-11 01:26:12,728 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-05-11 01:26:15,075 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-05-11 01:26:15,075 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1010', 'month': '2025-06'}
+2026-05-11 01:26:15,092 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-05-11 01:26:16,551 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-05-11 01:26:16,552 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "130㎡四居 | 三代同堂 | 通体砖", "效率": "覆盖率:82%\\n手动辅助清扫:3次/天\\n定时清扫使用率:60%", "耗材": "电池衰减:15%\\n边刷寿命:剩余45天", "对比": "大户型中操作便捷性低于同类20%"}
+2026-05-11 01:26:19,145 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-05-11 01:26:19,145 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '大户型扫地机器人使用建议和保养方法'}
+2026-05-11 01:26:24,327 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-05-11 01:26:25,901 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-05-11 01:26:25,901 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 大户型扫地机器人使用建议包括：选择续航时间长、吸力强、具备智能导航和分区清扫功能的机型；定期清理尘盒、滚刷和滤网；避免在潮湿或有电线杂物的地面上运行。保养方法包括：每次使用后清空尘盒并擦拭传感器，每周清洗滤网和滚刷，每月检查边刷磨损情况并及时更换，长期不用时应充满电后存放于干燥处。
